@@ -23,30 +23,7 @@ inventoryData = [
     price: 150,
     mafDate: "2025-12-31",
   },
-  {
-    image: "https://www.digitaltrends.com/uploads/2024/07/surface-laptop-7-06-e1746774119939.jpg",
-    name: "Laptop",
-    category: "Electronics",
-    quantity: 10,
-    price: 1200,
-    mafDate: "2025-12-31",
-  },
-  {
-    image: "https://blogassets.airtel.in/wp-content/uploads/2024/10/new-smartphone-presentation.jpg",
-    name: "Smartphone",
-    category: "Electronics",
-    quantity: 25,
-    price: 800,
-    mafDate: "2025-12-31",
-  },
-  {
-    image: "https://www.headphonezone.in/cdn/shop/files/Headphone-Zone-Meze-Strada-Desktop-Homepage-Banner.jpg?v=1771936610&width=2160",
-    name: "Headphones",
-    category: "Accessories",
-    quantity: 50,
-    price: 150,
-    mafDate: "2025-12-31",
-  },
+  
 ];
 
 var allData = document.querySelector(".view-data");
